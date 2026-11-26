@@ -12,13 +12,8 @@ people with neurological conditions.
   promoter definition tool is in preparation, and its code will be released on publication.
 - **Heat and neurological disease:** which brain regions and which disease genes are vulnerable to heat
   ([bioRxiv 2026](https://doi.org/10.64898/2026.06.22.733716); [JNNP 2026](https://pubmed.ncbi.nlm.nih.gov/41698708/)).
-- **Polygenic risk:** PRS in rare epilepsy cohorts and multi-centre GWAS
-  ([SUDEP, eBioMedicine 2025](https://pubmed.ncbi.nlm.nih.gov/40731221/)).
+- **Polygenic risk:** PRS (multiple traits) in rare epilepsy cohorts vs controls
 
-### Repositories
-
-- [**scn1a-cortex-celltype**](https://github.com/susannapa/scn1a-cortex-celltype): where *SCN1A* is
-  expressed across human cortical development, from a 709,000-nucleus single-cell atlas (Python).
 
 ### Tools
 
